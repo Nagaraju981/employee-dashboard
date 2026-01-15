@@ -26,7 +26,7 @@ Ensure the following are installed:
 
 ### 2️⃣ Clone the Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/Nagaraju981/employee-dashboard.git
 cd employee-dashboard
 ```
 
